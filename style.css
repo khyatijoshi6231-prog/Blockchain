@@ -1,0 +1,163 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f5f7fa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Main Container */
+.container {
+    width: 90%;
+    max-width: 500px;
+}
+
+/* Card */
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+}
+
+/* Title */
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Inputs */
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+}
+
+input:focus, textarea:focus {
+    border-color: #4CAF50;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #4CAF50;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* Secondary Button */
+.secondary-btn {
+    background: #2196F3;
+}
+
+.secondary-btn:hover {
+    background: #1976D2;
+}
+
+/* Campaign Info */
+.campaign {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 8px;
+}
+
+/* Text */
+p {
+    margin: 5px 0;
+    color: #555;
+}
+.section {
+    margin-top: 20px;
+}
+
+.info-box {
+    background: #eef6ff;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+.main-layout {
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    padding: 20px;
+}
+
+.side {
+    width: 200px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Image fix */
+.side img {
+    width: 110%;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 10px;
+    display: block;   /* IMPORTANT FIX */
+}
+
+/* Hover effect */
+.side img:hover {
+    transform: scale(1.05);
+}
+
+/* Text spacing */
+.side p {
+    font-size: 14px;
+    margin-bottom: 15px;
+    color: #444;
+}
+
+/* Center card size */
+.container {
+    max-width: 900px;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .main-layout {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .side {
+        width: 90%;
+    }
+}

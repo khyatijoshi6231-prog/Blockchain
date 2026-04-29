@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Crowdfunding DApp</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="main-layout">
+
+  <!-- LEFT SIDE IMAGES -->
+  <div class="side left">
+    <h3>📸 Campaign Ideas</h3>
+
+    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=500">
+<h4>Startup Funding</h4>
+
+<img src="https://www.gavi.org/sites/default/files/vaccineswork/2025/Header/health-care-workers-vaccinate-children-typhoid-conjugate-vaccine-campaign-nairobi-0725_moh-kenya.jpg?w=500">
+<h4>Medical Help</h4>
+
+<img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?w=500">
+<h4>Education Support</h4>
+
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=500">
+<h4>Business Idea</h4>
+  </div>
+
+  <!-- CENTER UI START -->
+  <div class="container">
+  <div class="card">
+
+    <!-- HEADER -->
+    <h1>🚀 Crowdfunding Platform</h1>
+    <p style="text-align:center; margin-bottom:20px;">
+      Raise funds for your ideas or support others using secure blockchain technology.
+    </p>
+
+    <!-- CONNECT -->
+    <button id="connectWalletBtn">🔗 Connect Wallet</button>
+
+    <!-- WHAT IS CAMPAIGN -->
+    <div class="section info-box">
+      <h3>💡 What is a Campaign?</h3>
+      <p>
+        A campaign is a fundraising request. You can create a campaign to raise money 
+        for a cause like education, medical help, or a startup idea.
+      </p>
+    </div>
+
+    <!-- CREATE CAMPAIGN -->
+    <div class="section">
+      <h3>📝 Create Your Campaign</h3>
+
+      <input id="goal" placeholder="Enter goal amount (in Wei)">
+      <input id="duration" placeholder="Enter duration (in seconds)">
+
+      <button onclick="createCampaign()">Create Campaign</button>
+    </div>
+
+    <!-- CONTRIBUTE -->
+    <div class="section">
+      <h3>💰 Support a Campaign</h3>
+
+      <p style="font-size:14px;">
+        Enter campaign ID and amount to contribute.
+      </p>
+
+      <input id="campaignId" placeholder="Campaign ID">
+      <input id="amount" placeholder="Amount in ETH">
+
+      <button class="secondary-btn" onclick="contribute()">Fund Campaign</button>
+    </div>
+
+    <!-- ACTIONS -->
+    <div class="section">
+      <h3>⚙️ Campaign Actions</h3>
+
+      <p style="font-size:14px;">
+        Release funds if goal is reached or claim refund if not.
+      </p>
+
+      <input id="actionId" placeholder="Campaign ID">
+
+      <button onclick="releaseFunds()">Release Funds</button>
+      <button class="secondary-btn" onclick="refund()">Get Refund</button>
+    </div>
+
+    <!-- HOW IT WORKS -->
+    <div class="section info-box">
+      <h3>🔍 How This Platform Works</h3>
+      <ul>
+        <li>Create a campaign with a goal amount</li>
+        <li>Users contribute funds securely</li>
+        <li>If goal is reached → funds released</li>
+        <li>If goal not reached → users get refund</li>
+      </ul>
+    </div>
+
+      </div>
+  </div>
+
+  <!-- RIGHT SIDE IMAGES -->
+  <div class="side right">
+    <h3>💰 Support Campaigns</h3>
+
+    <img src="https://usnannyinstitute.com/wp-content/uploads/2019/07/411585c7674442a0a0219371a9993f31.jpeg?w=500">
+<h4>Charity Donation</h4>
+
+<img src="https://news4sanantonio.com/resources/media2/16x9/635/986/0x28/90/7ed4be30-16aa-45ca-b925-c9dbb68c71b4-hebdisasterrelief3.jpg?w=500">
+<h4>Disaster Relief</h4>
+
+<img src="https://images.unsplash.com/photo-1559027615-cd4628902d4a?w=500">
+<h4>Community Help</h4>
+
+<img src="https://humanepro.org/sites/default/files/styles/article_new/public/images/post/AWLA_Beagles_Intake-6175.jpeg?itok=1hUkIoxl?w=500">
+<h4>Animal Support</h4>
+  </div>
+
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/ethers@5.7.2/dist/ethers.umd.min.js"></script>
+
+<script>
+  console.log("Ethers loaded:", typeof ethers);
+</script>
+
+<script src="app.js" defer></script>
+
+</body>
+</html>
